@@ -3,7 +3,7 @@
 
 ---
 
-## ✨ About
+## /About
 
 A personal portfolio website with a bold, high-contrast **pink** (obviously) aesthetic that fuses:
 - **Formula 1** — speed lines, racing typography, sharp clip-path angles, precision
@@ -11,7 +11,7 @@ A personal portfolio website with a bold, high-contrast **pink** (obviously) aes
 
 ---
 
-## 📁 Project Structure
+## /Project Structure
 
 ```
 portfolio/
@@ -25,7 +25,7 @@ portfolio/
 
 ---
 
-## 🚀 How to Run Locally
+## /How to Run Locally
 
 ### Option 1 — Just open the file (simplest)
 ```bash
@@ -59,7 +59,7 @@ Install the **Live Server** extension, right-click `index.html` → *Open with L
 
 ---
 
-## 🎨 Design Decisions
+## /Design Decisions
 
 | Choice | Reasoning |
 |---|---|
@@ -74,7 +74,7 @@ Install the **Live Server** extension, right-click `index.html` → *Open with L
 
 ---
 
-## 🖱️ Interactions
+## /Interactions
 
 - **Custom cursor** — floating dot + ring + trailing fade particles
 - **Hover effects** — cursor enlarges on interactive elements
@@ -88,7 +88,7 @@ Install the **Live Server** extension, right-click `index.html` → *Open with L
 
 ---
 
-## 🔧 Customisation
+## /Customisation
 
 ### Change the name / info
 Edit `index.html` — search for `Alexandra Rose` and replace throughout.
@@ -112,7 +112,7 @@ Update the `@import` line in `styles.css` and the `--font-*` variables.
 
 ---
 
-## 📱 Responsive
+## /Responsive
 
 - ✅ Desktop (1440px+) — full layout, hero stats visible
 - ✅ Laptop (1200px) — slightly tightened padding
@@ -121,7 +121,7 @@ Update the `@import` line in `styles.css` and the `--font-*` variables.
 
 ---
 
-## 🛠️ Tech Stack
+## /Tech Stack
 
 | Layer | Tech |
 |---|---|
@@ -133,7 +133,7 @@ Update the `@import` line in `styles.css` and the `--font-*` variables.
 
 ---
 
-## 🏎️ Performance
+## /Performance
 
 - No frameworks = fast load
 - Google Fonts preconnected
@@ -144,4 +144,4 @@ Update the `@import` line in `styles.css` and the `--font-*` variables.
 
 ---
 
-*Built with 🌸 and the energy of a perfect qualifying lap + a Taylor Swift bridge*
+*Built with love and the energy of a perfect qualifying lap + a Taylor Swift bridge*
